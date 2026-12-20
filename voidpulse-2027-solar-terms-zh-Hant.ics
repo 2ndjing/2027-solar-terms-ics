@@ -1,0 +1,565 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VOIDPULSE//Cycle Traffic Light 2027 Solar Terms//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VOIDPULSE · 2027二十四節氣精力換季日曆（公版
+ ）
+X-WR-CALDESC:基於傳統天文節氣曆法的2027職場精力與行動
+ 換季提醒（公版通用）。獲取專屬於你個人時間座標的
+ 12個月紅綠燈與60個發力/留白關鍵日：https://cycle.voidpuls
+ e.art
+BEGIN:VEVENT
+UID:vp-free-2026-dongzhi-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20261222T090000
+DTEND:20261222T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 冬至 · 年度能量歸零與跨年留白錨點
+DESCRIPTION:【交節時刻】UTC+8 04:50\n【節律行動參考】冬至
+ 一陽生。適合砍掉年底無效社交與低價值瑣事，留出2
+ 小時復盤今年最順風與最消耗的月份，為2027蓄能。\n\n
+ ━━━━━━━━━━━━━━\n🧭 個人專屬節律提
+ 示：\n公版節氣對所有人相同，但每個人的「🟢順風發
+ 力月」與「🔴審慎留白月」截然不同。\n👉 免費測算
+ 你的2027行事畫像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttp
+ s://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 冬至 · 年度能量歸零與跨年留白錨點
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-xiaohan-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270105T090000
+DTEND:20270105T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 小寒 · 蓄力收攏與年度排期校準
+DESCRIPTION:【交節時刻】UTC+8 22:10\n【節律行動參考】節氣
+ 歲末蓄力期。切忌在年初盲目立過多Flag，優先鎖定全
+ 年最重要的1-2個核心突破方向，其餘果斷做減法。\n\n
+ ━━━━━━━━━━━━━━\n🧭 個人專屬節律提
+ 示：\n公版節氣對所有人相同，但每個人的「🟢順風發
+ 力月」與「🔴審慎留白月」截然不同。\n👉 免費測算
+ 你的2027行事畫像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttp
+ s://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 小寒 · 蓄力收攏與年度排期校準
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-dahan-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270120T090000
+DTEND:20270120T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 大寒 · 舊週期清零與清倉斷捨離
+DESCRIPTION:【交節時刻】UTC+8 15:30\n【節律行動參考】舊節
+ 氣年的最後一個節點（2月4日立春正式換年）。適合清
+ 理積壓任務、結清舊賬、給大腦和日程表騰出留白。\n\
+ n━━━━━━━━━━━━━━\n🧭 個人專屬節律提
+ 示：\n公版節氣對所有人相同，但每個人的「🟢順風發
+ 力月」與「🔴審慎留白月」截然不同。\n👉 免費測算
+ 你的2027行事畫像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttp
+ s://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 大寒 · 舊週期清零與清倉斷捨離
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-lichun-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270204T090000
+DTEND:20270204T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 ⚡立春 · 2027節氣新年正式開啟（換年大節點
+ ）
+DESCRIPTION:【交節時刻】UTC+8 09:46\n【節律行動參考】傳統
+ 天文曆法真正的2027換年起點！陽氣初生，最適合在今
+ 日校準全年12個月的發力窗與留白期，正式啟動春季核
+ 心計劃。\n\n━━━━━━━━━━━━━━\n🧭 個人
+ 專屬節律提示：\n公版節氣對所有人相同，但每個人的
+ 「🟢順風發力月」與「🔴審慎留白月」截然不同。\n
+ 👉 免費測算你的2027行事畫像 & 解鎖個人專屬60個關鍵
+ 日(.ics)：\nhttps://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=
+ zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 ⚡立春 · 2027節氣新年正式開啟（換年大節
+ 點）
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-yushui-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270219T090000
+DTEND:20270219T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 雨水 · 破冰試探與資源連接
+DESCRIPTION:【交節時刻】UTC+8 05:33\n【節律行動參考】春風
+ 化雨，適合低摩擦溝通、跨界約聊與小步快跑測試新想
+ 法，不宜強推硬碰硬的高壓談判。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 雨水 · 破冰試探與資源連接
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-jingzhe-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270306T090000
+DTEND:20270306T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 驚蟄 · 破局出擊與公開亮相
+DESCRIPTION:【交節時刻】UTC+8 03:39\n【節律行動參考】春雷
+ 驚百蟲，行動張力顯著走高。適合發佈新作品、主動提
+ 案、推進拖延已久的關鍵決策。\n\n━━━━━━━━
+ ━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對所
+ 有人相同，但每個人的「🟢順風發力月」與「🔴審慎
+ 留白月」截然不同。\n👉 免費測算你的2027行事畫像 & 
+ 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?
+ utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 驚蟄 · 破局出擊與公開亮相
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-chunfen-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270321T090000
+DTEND:20270321T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 春分 · Q1晝夜平衡審視點
+DESCRIPTION:【交節時刻】UTC+8 04:24\n【節律行動參考】晝夜
+ 均分。檢視開年以來的精力收支：是否在低回報事務上
+ 過度透支？及時重新分配時間權重。\n\n━━━━━━
+ ━━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣
+ 對所有人相同，但每個人的「🟢順風發力月」與「🔴
+ 審慎留白月」截然不同。\n👉 免費測算你的2027行事畫
+ 像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse
+ .art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 春分 · Q1晝夜平衡審視點
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-qingming-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270405T090000
+DTEND:20270405T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 清明 · 釐清主線與減負澄明
+DESCRIPTION:【交節時刻】UTC+8 08:17\n【節律行動參考】氣清
+ 景明。適合跳出日常瑣碎看全局，砍掉偏離主線的支線
+ 任務，保持決策視野清爽。\n\n━━━━━━━━━━
+ ━━━━\n🧭 個人專屬節律提示：\n公版節氣對所有人
+ 相同，但每個人的「🟢順風發力月」與「🔴審慎留白
+ 月」截然不同。\n👉 免費測算你的2027行事畫像 & 解鎖
+ 個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?utm_so
+ urce=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 清明 · 釐清主線與減負澄明
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-guyu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270420T090000
+DTEND:20270420T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 穀雨 · 深耕紮根與基本盤澆灌
+DESCRIPTION:【交節時刻】UTC+8 15:17\n【節律行動參考】雨生
+ 百穀，春季收官節點。把精力投向能產生長期複利的核
+ 心資產、作品集或核心客戶關係。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 穀雨 · 深耕紮根與基本盤澆灌
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-lixia-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270506T090000
+DTEND:20270506T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 ⚡立夏 · 夏季加速檔位切換
+DESCRIPTION:【交節時刻】UTC+8 01:25\n【節律行動參考】萬物
+ 繁茂，進入外顯產出季。注意把控推進節奏，避免情緒
+ 急躁導致多線作戰消耗。\n\n━━━━━━━━━━━
+ ━━━\n🧭 個人專屬節律提示：\n公版節氣對所有人相
+ 同，但每個人的「🟢順風發力月」與「🔴審慎留白月
+ 」截然不同。\n👉 免費測算你的2027行事畫像 & 解鎖個
+ 人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?utm_sourc
+ e=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 ⚡立夏 · 夏季加速檔位切換
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-xiaoman-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270521T090000
+DTEND:20270521T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 小滿 · 小得盈滿，忌求滿求全
+DESCRIPTION:【交節時刻】UTC+8 14:18\n【節律行動參考】東方
+ 節律智慧之精髓：小滿即是最佳狀態。日程排期留出20%
+ 緩衝餘量，不追求極致滿載。\n\n━━━━━━━━━
+ ━━━━━\n🧭 個人專屬節律提示：\n公版節氣對所有
+ 人相同，但每個人的「🟢順風發力月」與「🔴審慎留
+ 白月」截然不同。\n👉 免費測算你的2027行事畫像 & 解
+ 鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?utm
+ _source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 小滿 · 小得盈滿，忌求滿求全
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-mangzhong-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270606T090000
+DTEND:20270606T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 芒種 · 忙有所種，精準取捨
+DESCRIPTION:【交節時刻】UTC+8 05:25\n【節律行動參考】仲夏
+ 高密度交付期。既要收割上半年階段成果，也要果斷捨
+ 棄遲遲不出結果的沉沒成本項目。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 芒種 · 忙有所種，精準取捨
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-xiazhi-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270621T090000
+DTEND:20270621T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 ⚡夏至 · 年中極盛點與防過熱警戒
+DESCRIPTION:【交節時刻】UTC+8 22:11\n【節律行動參考】白晝
+ 最長、陽極陰生。年中衝刺之餘務必警惕心浮氣躁與精
+ 力過熱，重要拍板前強制冷靜24小時。\n\n━━━━━━
+ ━━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣
+ 對所有人相同，但每個人的「🟢順風發力月」與「🔴
+ 審慎留白月」截然不同。\n👉 免費測算你的2027行事畫
+ 像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse
+ .art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 ⚡夏至 · 年中極盛點與防過熱警戒
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-xiaoshu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270707T090000
+DTEND:20270707T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 小暑 · 降噪節能與核心聚焦
+DESCRIPTION:【交節時刻】UTC+8 15:37\n【節律行動參考】盛夏
+ 消耗感上升。減少高頻無效會議與情緒拉扯，把黃金精
+ 力濃縮在每天上午最清醒的3小時。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 小暑 · 降噪節能與核心聚焦
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-dashu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270723T090000
+DTEND:20270723T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 大暑 · 戰略留白與防倦怠休整
+DESCRIPTION:【交節時刻】UTC+8 09:04\n【節律行動參考】全年
+ 最易出現身心倦怠（Burnout）的時段。允許自己放慢半
+ 拍，以靜制動，蓄養下半場耐力。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 大暑 · 戰略留白與防倦怠休整
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-liqiu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270808T090000
+DTEND:20270808T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 ⚡立秋 · 下半場收斂聚焦與結果導向
+DESCRIPTION:【交節時刻】UTC+8 01:26\n【節律行動參考】由發
+ 散轉為收斂。停止盲目開新坑，把下半年重心全面轉向
+ 變現閉環、交付質量與結果落袋。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 ⚡立秋 · 下半場收斂聚焦與結果導向
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-chushu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270823T090000
+DTEND:20270823T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 處暑 · 暑退氣清，恢復深度工作節奏
+DESCRIPTION:【交節時刻】UTC+8 16:14\n【節律行動參考】燥熱
+ 漸退，專注力回升。適合重啟高難度寫作、系統架構、
+ 複雜談判等深度腦力工作。\n\n━━━━━━━━━━
+ ━━━━\n🧭 個人專屬節律提示：\n公版節氣對所有人
+ 相同，但每個人的「🟢順風發力月」與「🔴審慎留白
+ 月」截然不同。\n👉 免費測算你的2027行事畫像 & 解鎖
+ 個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?utm_so
+ urce=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 處暑 · 暑退氣清，恢復深度工作節奏
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-bailu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270908T090000
+DTEND:20270908T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 白露 · 沉澱方法論與結構化梳理
+DESCRIPTION:【交節時刻】UTC+8 04:28\n【節律行動參考】秋氣
+ 漸深，思慮周密。適合將前8個月的零散經驗固化為SOP
+ 、作品資產或可復用的方法論。\n\n━━━━━━━━
+ ━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對所
+ 有人相同，但每個人的「🟢順風發力月」與「🔴審慎
+ 留白月」截然不同。\n👉 免費測算你的2027行事畫像 & 
+ 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?
+ utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 白露 · 沉澱方法論與結構化梳理
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-qiufen-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20270923T090000
+DTEND:20270923T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 秋分 · Q3收支復盤與Q4衝刺校準
+DESCRIPTION:【交節時刻】UTC+8 14:01\n【節律行動參考】下半
+ 年晝夜平衡點。盤點年度目標完成度，砍掉今年已無必
+ 要硬撐的非核心事項，輕裝進入Q4。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 秋分 · Q3收支復盤與Q4衝刺校準
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-hanlu-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20271008T090000
+DTEND:20271008T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 寒露 · 穩紮穩打與現金流/成果護城河
+DESCRIPTION:【交節時刻】UTC+8 20:17\n【節律行動參考】露寒
+ 而冷，決策宜穩不宜險。優先推進高確定性合作與回款
+ 閉環，遠離高槓桿投機。\n\n━━━━━━━━━━━
+ ━━━\n🧭 個人專屬節律提示：\n公版節氣對所有人相
+ 同，但每個人的「🟢順風發力月」與「🔴審慎留白月
+ 」截然不同。\n👉 免費測算你的2027行事畫像 & 解鎖個
+ 人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?utm_sourc
+ e=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 寒露 · 穩紮穩打與現金流/成果護城河
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-shuangjiang-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20271023T090000
+DTEND:20271023T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 霜降 · 秋季收官與去偽存真
+DESCRIPTION:【交節時刻】UTC+8 23:33\n【節律行動參考】入冬
+ 前的最後修剪期。識別並淘汰消耗你情緒和精力的低質
+ 量合作或冗餘流程。\n\n━━━━━━━━━━━━━
+ ━\n🧭 個人專屬節律提示：\n公版節氣對所有人相同，
+ 但每個人的「🟢順風發力月」與「🔴審慎留白月」截
+ 然不同。\n👉 免費測算你的2027行事畫像 & 解鎖個人專
+ 屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art/?utm_source=free
+ _ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 霜降 · 秋季收官與去偽存真
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-lidong-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20271107T090000
+DTEND:20271107T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 ⚡立冬 · 能量內收與冬季蓄藏開啟
+DESCRIPTION:【交節時刻】UTC+8 23:38\n【節律行動參考】冬主
+ 藏。從外向擴張轉為向內深耕：保障睡眠、補充認知輸
+ 入、打磨明年新產品的底層內功。\n\n━━━━━━━
+ ━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣對
+ 所有人相同，但每個人的「🟢順風發力月」與「🔴審
+ 慎留白月」截然不同。\n👉 免費測算你的2027行事畫像 
+ & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse.art
+ /?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 ⚡立冬 · 能量內收與冬季蓄藏開啟
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-xiaoxue-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20271122T090000
+DTEND:20271122T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 小雪 · 節奏放緩與深度思考窗
+DESCRIPTION:【交節時刻】UTC+8 21:16\n【節律行動參考】外界
+ 喧囂漸靜。適合閉門做長週期戰略思考、整理年度知識
+ 庫，不必因他人年底焦慮而自亂陣腳。\n\n━━━━━
+ ━━━━━━━━━\n🧭 個人專屬節律提示：\n公版節
+ 氣對所有人相同，但每個人的「🟢順風發力月」與「
+ 🔴審慎留白月」截然不同。\n👉 免費測算你的2027行事
+ 畫像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpu
+ lse.art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 小雪 · 節奏放緩與深度思考窗
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-daxue-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20271207T090000
+DTEND:20271207T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 大雪 · 歲末收官衝刺與邊界守護
+DESCRIPTION:【交節時刻】UTC+8 16:37\n【節律行動參考】集中
+ 完成本年度最後一批關鍵交付，同時嚴格守護個人精力
+ 邊界，拒絕無意義的年底湊數項目。\n\n━━━━━━
+ ━━━━━━━━\n🧭 個人專屬節律提示：\n公版節氣
+ 對所有人相同，但每個人的「🟢順風發力月」與「🔴
+ 審慎留白月」截然不同。\n👉 免費測算你的2027行事畫
+ 像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpulse
+ .art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 大雪 · 歲末收官衝刺與邊界守護
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-free-2027-dongzhi-zh-Hant@cycle.voidpulse.art
+DTSTAMP:20261215T050000Z
+DTSTART:20271222T090000
+DTEND:20271222T091500
+TRANSP:TRANSPARENT
+SUMMARY:🪐 ⚡冬至 · 2027年度復盤與2028新週期錨定
+DESCRIPTION:【交節時刻】UTC+8 10:42\n【節律行動參考】一陽
+ 復始，全年節律閉環！復盤2027的順風發力成果與留白
+ 智慧，準備開啟2028全新個人週期排期。\n\n━━━━━
+ ━━━━━━━━━\n🧭 個人專屬節律提示：\n公版節
+ 氣對所有人相同，但每個人的「🟢順風發力月」與「
+ 🔴審慎留白月」截然不同。\n👉 免費測算你的2027行事
+ 畫像 & 解鎖個人專屬60個關鍵日(.ics)：\nhttps://cycle.voidpu
+ lse.art/?utm_source=free_ics&utm_lang=zh-Hant
+URL:https://cycle.voidpulse.art/?utm_source=free_ics&utm_lang=zh-Hant
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐 ⚡冬至 · 2027年度復盤與2028新週期錨定
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
